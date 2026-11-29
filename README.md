@@ -244,7 +244,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/clinguard-laya-rag">ClinGuard-RAG (Clinguard-Laya-RAG)</a></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png" alt="Clinguard RAG project cover" />
+      <a href="https://github.com/saberfazliahmadi/clinguard-laya-rag"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png" alt="Clinguard RAG project cover" /></a>
       <p><b>Calibrated System-1 Decision Layer for Healthcare RAG using Laya & Jev principles</b></p>
       <p>
         A calibrated decision and verification layer that helps clinical Retrieval-Augmented Generation (RAG) systems filter out bad evidence, detect conflicting medical guidelines, and abstain when uncertain.
@@ -257,7 +257,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/rag-document-qa">RAG - Document - QA</a></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/rag-document-qa/main/assets/rag-blueprint-banner.png" alt="RAG document QA project cover" />
+      <a href="https://github.com/saberfazliahmadi/rag-document-qa"><img src="https://raw.githubusercontent.com/saberfazliahmadi/rag-document-qa/main/assets/rag-blueprint-banner.png" alt="RAG document QA project cover" /></a>
       <p><b>Retrieval-Augmented Generation (RAG) pipeline in Python: ingest PDF/DOCX/TXT documents into ChromaDB and ask questions with grounded, source-cited LLM answers.</b></p>
       <p>
         An evaluation-first RAG system. Ask questions about your own documents and get grounded, source-cited answers — from a pipeline where every architectural decision is measured before it is trusted.
@@ -272,7 +272,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
   <tr>
     <td width="50%" valign="top">
       <h3>🏥 <a href="https://github.com/saberfazliahmadi/clinic-management-software">MatabeOnline Clinic Management Software</a></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/images/Architecting_the_Intelligent_Clinic_Slide_1.png" alt="MatabeOnline clinic management software cover" />
+      <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/images/Architecting_the_Intelligent_Clinic_Slide_1.png" alt="MatabeOnline clinic management software cover" /></a>
       <p><b>An AI-powered web platform for clinics.</b></p>
       <p>
         A working healthcare web app that manages clinic operations and assists doctors with AI tools. I contributed across four progressive engineering roles — system design, frontend, backend, data and AI integration.
@@ -309,7 +309,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
   <tr>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/saberfazliahmadi/ML_Analysis_Regression_Classification_Clustering">Comprehensive ML Analysis</a></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/ML_Analysis_Regression_Classification_Clustering/main/images/Smart_Laboratory_ML_Blueprint_Logo.png" alt="Machine learning analysis project cover" />
+      <a href="https://github.com/saberfazliahmadi/ML_Analysis_Regression_Classification_Clustering"><img src="https://raw.githubusercontent.com/saberfazliahmadi/ML_Analysis_Regression_Classification_Clustering/main/images/Smart_Laboratory_ML_Blueprint_Logo.png" alt="Machine learning analysis project cover" /></a>
       <p><b>End-to-end ML workflows: regression, classification, clustering.</b></p>
       <p>
         A comprehensive machine learning analysis on a dataset, comparing the accuracy of various regression and classification models, selecting the best model, and applying clustering techniques.
@@ -324,7 +324,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
     </td>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/Laravel-Tips">Laravel Tips &amp; Best Practices</a></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/Laravel-Tips/main/images/The_Laravel_Engineering_Blueprint_Slide_1.png" alt="Laravel tips project cover" />
+      <a href="https://github.com/saberfazliahmadi/Laravel-Tips"><img src="https://raw.githubusercontent.com/saberfazliahmadi/Laravel-Tips/main/images/The_Laravel_Engineering_Blueprint_Slide_1.png" alt="Laravel tips project cover" /></a>
       <p><b>An open knowledge base for backend developers.</b></p>
       <p>
         A growing collection of practical Laravel tips: Eloquent, query optimization, caching, common mistakes, and backend design — written for working developers.
@@ -346,7 +346,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
   <tr>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/spam-detection-tfidf">Spam Detection with TF-IDF and Decision Trees</a></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/spam-detection-tfidf/main/images/Spam_Detection_Across_Text_Domains_Slide_1.png" alt="Spam detection project cover" />
+      <a href="https://github.com/saberfazliahmadi/spam-detection-tfidf"><img src="https://raw.githubusercontent.com/saberfazliahmadi/spam-detection-tfidf/main/images/Spam_Detection_Across_Text_Domains_Slide_1.png" alt="Spam detection project cover" /></a>
       <p><b>A notebook-driven machine learning project for classifying spam vs. ham text using TF-IDF feature extraction and decision tree modeling.</b></p>
       <p>
         This project demonstrates the end-to-end workflow for text classification: clean and normalize raw text, transform it into numeric features with TF-IDF, train and evaluate classification models, and compare performance across domains.
@@ -354,7 +354,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
     </td>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack">EU Trustworthy LLM Stack</a></h3>
-      <img src="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack/blob/main/docs/overview/EU%20Trustworthy%20LLM%20Stack.png" alt="Spam detection project cover" />
+      <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack"><img src="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack/blob/main/docs/overview/EU%20Trustworthy%20LLM%20Stack.png" alt="Spam detection project cover" /></a>
       <p><b>Open-source reference stack for a fictional EU AI Act (Annex III) HR assistant in FastAPI: 5-layer safety guardrails, RAG fact-checking, fairness & red-team audits, PyTorch labs, and 91 offline CI tests.</b></p>
      <p>
        What This Project Is (In Plain English)
