@@ -243,6 +243,20 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>💡 <a href="https://github.com/saberfazliahmadi/hybrid-vision-llm-inspector">Hybrid Vision-LLM Inspector</a></h3>
+      <a href="https://github.com/saberfazliahmadi/hybrid-vision-llm-inspector"><img src="https://raw.githubusercontent.com/saberfazliahmadi/hybrid-vision-llm-inspector/main/docs/assets/hybrid_vision_infographic.gif" alt="Hybrid Vision-LLM Inspector" /></a>
+      <p><b>Deterministic-first industrial visual QA combining classical CV gating (SIFT/RANSAC, Hough), ROI segmentation (-91% VLM tokens), custom PyTorch CNNs (ResNetCBAM, MobileNetSE, Grad-CAM), Visual RAG & grounded LLM guardrails (FastAPI, Ollama, Docker).</b></p>
+      <p>Deterministic-first visual quality inspection for precision machined parts. Classical computer vision verifies what can be verified exactly, segmentation cuts the image down to the anomalous regions, lightweight attention CNNs classify and explain, a visual RAG store retrieves similar historical defects, and an LLM only writes up verified, structured evidence, behind deterministic guardrails it cannot override.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/">EU Tech & AI Jobs - Live</a></h3>
+      <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/"><img src="https://github.com/saberfazliahmadi/eu-tech-jobs-live/blob/main/docs/assets/linkedin-infographic.gif" alt="EU Tech - AI Jobs - Live" /></a>
+      <p>Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, X-rayed for pay, visa & hidden language requirements, and built to filter out ghost jobs.</p>
+     <p>⚡ Match My Skills / CV — paste your CV or pick your stack in the dashboard and get every job ranked by fit, 100% in your browser (nothing is uploaded).</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/clinguard-laya-rag">ClinGuard-RAG (Clinguard-Laya-RAG)</a></h3>
       <a href="https://github.com/saberfazliahmadi/clinguard-laya-rag"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png" alt="Clinguard RAG project cover" /></a>
       <p><b>Calibrated System-1 Decision Layer for Healthcare RAG using Laya & Jev principles</b></p>
@@ -366,20 +380,6 @@ Under the EU AI Act (the European Union's law for artificial intelligence), AI u
 
 This repository builds the assistant and the complete safety, fairness and testing system around it. Every claim about the assistant is backed by code you can run, an automated test, a written report and a chart.
       </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💡 <a href="https://github.com/saberfazliahmadi/hybrid-vision-llm-inspector">Hybrid Vision-LLM Inspector</a></h3>
-      <a href="https://github.com/saberfazliahmadi/hybrid-vision-llm-inspector"><img src="https://raw.githubusercontent.com/saberfazliahmadi/hybrid-vision-llm-inspector/main/docs/assets/hybrid_vision_infographic.gif" alt="Hybrid Vision-LLM Inspector" /></a>
-      <p><b>Deterministic-first industrial visual QA combining classical CV gating (SIFT/RANSAC, Hough), ROI segmentation (-91% VLM tokens), custom PyTorch CNNs (ResNetCBAM, MobileNetSE, Grad-CAM), Visual RAG & grounded LLM guardrails (FastAPI, Ollama, Docker).</b></p>
-      <p>Deterministic-first visual quality inspection for precision machined parts. Classical computer vision verifies what can be verified exactly, segmentation cuts the image down to the anomalous regions, lightweight attention CNNs classify and explain, a visual RAG store retrieves similar historical defects, and an LLM only writes up verified, structured evidence, behind deterministic guardrails it cannot override.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/">EU Tech & AI Jobs - Live</a></h3>
-      <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/"><img src="https://github.com/saberfazliahmadi/eu-tech-jobs-live/blob/main/docs/assets/linkedin-infographic.gif" alt="EU Tech - AI Jobs - Live" /></a>
-      <p>Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, X-rayed for pay, visa & hidden language requirements, and built to filter out ghost jobs.</p>
-     <p>⚡ Match My Skills / CV — paste your CV or pick your stack in the dashboard and get every job ranked by fit, 100% in your browser (nothing is uploaded).</p>
     </td>
   </tr>
 </table>
