@@ -251,7 +251,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/">EU Tech & AI Jobs - Live</a></h3>
       <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/"><img src="https://github.com/saberfazliahmadi/eu-tech-jobs-live/blob/main/docs/assets/linkedin-infographic.gif" alt="EU Tech - AI Jobs - Live" /></a>
-      <p>Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, X-rayed for pay, visa & hidden language requirements, and built to filter out ghost jobs.</p>
+      <p><b>Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, X-rayed for pay, visa & hidden language requirements, and built to filter out ghost jobs.</b></p>
      <p>⚡ Match My Skills / CV — paste your CV or pick your stack in the dashboard and get every job ranked by fit, 100% in your browser (nothing is uploaded).</p>
     </td>
   </tr>
