@@ -376,10 +376,10 @@ This repository builds the assistant and the complete safety, fairness and testi
       <p>Deterministic-first visual quality inspection for precision machined parts. Classical computer vision verifies what can be verified exactly, segmentation cuts the image down to the anomalous regions, lightweight attention CNNs classify and explain, a visual RAG store retrieves similar historical defects, and an LLM only writes up verified, structured evidence, behind deterministic guardrails it cannot override.</p>
     </td>
     <td width="50%" valign="top">
-      <h3></h3>
-      <p></p>
-     <p></p>
-      <p></p>
+      <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/">EU Tech & AI Jobs - Live</a></h3>
+      <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/"><img src="https://github.com/saberfazliahmadi/eu-tech-jobs-live/blob/main/docs/assets/linkedin-infographic.gif" alt="EU Tech - AI Jobs - Live" /></a>
+      <p>Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, X-rayed for pay, visa & hidden language requirements, and built to filter out ghost jobs.</p>
+     <p>⚡ Match My Skills / CV — paste your CV or pick your stack in the dashboard and get every job ranked by fit, 100% in your browser (nothing is uploaded).</p>
     </td>
   </tr>
 </table>
