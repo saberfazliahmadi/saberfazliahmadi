@@ -242,6 +242,14 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
 
 <table>
   <tr>
+    <td width="100%" valign="top">
+      <h3>💡 <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator">NeuroSymbolic LLM Orchestrator</a></h3>
+      <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator"><img src="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator/raw/main/docs/assets/neurosymbolic_flow.gif" alt="NeuroSymbolic LLM Orchestrator" /></a>
+      <p><b>Neuro-symbolic agent orchestrator for DACH supply-chain & SLA compliance - combining Horn logic, Allen temporal reasoning, HTN/POP/A* planning, RL/PPO routing, Behavior Trees, and a FastAPI XAI console.</b></p>
+      <p>A neuro-symbolic agent orchestrator for DACH supply-chain, logistics and SLA compliance, in German and English. The LLM only translates free text into a typed frame; deterministic symbolic engines then verify the rules, the timelines and the tool plan before anything runs.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/hybrid-vision-llm-inspector">Hybrid Vision-LLM Inspector</a></h3>
       <a href="https://github.com/saberfazliahmadi/hybrid-vision-llm-inspector"><img src="https://raw.githubusercontent.com/saberfazliahmadi/hybrid-vision-llm-inspector/main/docs/assets/hybrid_vision_infographic.gif" alt="Hybrid Vision-LLM Inspector" /></a>
