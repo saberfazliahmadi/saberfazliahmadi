@@ -242,11 +242,24 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
 
 <table>
   <tr>
-    <td width="100%" valign="top">
+    <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator">NeuroSymbolic LLM Orchestrator</a></h3>
       <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator"><img src="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator/raw/main/docs/assets/neurosymbolic_flow.gif" alt="NeuroSymbolic LLM Orchestrator" /></a>
       <p><b>Neuro-symbolic agent orchestrator for DACH supply-chain & SLA compliance - combining Horn logic, Allen temporal reasoning, HTN/POP/A* planning, RL/PPO routing, Behavior Trees, and a FastAPI XAI console.</b></p>
       <p>A neuro-symbolic agent orchestrator for DACH supply-chain, logistics and SLA compliance, in German and English. The LLM only translates free text into a typed frame; deterministic symbolic engines then verify the rules, the timelines and the tool plan before anything runs.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack">EU Trustworthy LLM Stack</a></h3>
+      <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack"><img src="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack/blob/main/docs/overview/EU%20Trustworthy%20LLM%20Stack.png" alt="Spam detection project cover" /></a>
+      <p><b>Open-source reference stack for a fictional EU AI Act (Annex III) HR assistant in FastAPI: 5-layer safety guardrails, RAG fact-checking, fairness & red-team audits, PyTorch labs, and 91 offline CI tests.</b></p>
+     <p>
+       What This Project Is (In Plain English)
+      </p>
+      <p>
+       ExampleHR Assistant is a fictional AI assistant for HR and careers in Germany. It answers questions about company HR policy and helps people prepare for job applications and interviews.
+Under the EU AI Act (the European Union's law for artificial intelligence), AI used in hiring is legally "high-risk" (Annex III, point 4). High-risk AI must be safe, fair, documented and supervised by humans.
+This repository builds the assistant and the complete safety, fairness and testing system around it. Every claim about the assistant is backed by code you can run, an automated test, a written report and a chart.
+      </p>
     </td>
   </tr>
   <tr>
