@@ -244,13 +244,13 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
   <tr>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator">NeuroSymbolic LLM Orchestrator</a></h3>
-      <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator"><img src="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator/raw/main/docs/assets/neurosymbolic_flow.gif" alt="NeuroSymbolic LLM Orchestrator" /></a>
+      <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator"><img src="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator/docs/assets/neurosymbolic_flow.gif" alt="NeuroSymbolic LLM Orchestrator" /></a>
       <p><b>Neuro-symbolic agent orchestrator for DACH supply-chain & SLA compliance - combining Horn logic, Allen temporal reasoning, HTN/POP/A* planning, RL/PPO routing, Behavior Trees, and a FastAPI XAI console.</b></p>
       <p>A neuro-symbolic agent orchestrator for DACH supply-chain, logistics and SLA compliance, in German and English. The LLM only translates free text into a typed frame; deterministic symbolic engines then verify the rules, the timelines and the tool plan before anything runs.</p>
     </td>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack">EU Trustworthy LLM Stack</a></h3>
-      <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack"><img src="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack/docs/overview/eu_trustworthy_llm_stack_flow.gif" alt="How to Stop AI Hallucinations, Attacks &amp; Bias — 5-Layer Safety Blueprint (EU Trustworthy LLM Stack)" ></a>
+      <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack"><img src="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack/blob/main/docs/overview/eu_trustworthy_llm_stack_flow.gif" alt="How to Stop AI Hallucinations, Attacks &amp; Bias — 5-Layer Safety Blueprint (EU Trustworthy LLM Stack)" ></a>
       <p><b>Open-source reference stack for a fictional EU AI Act (Annex III) HR assistant in FastAPI: 5-layer safety guardrails, RAG fact-checking, fairness & red-team audits, PyTorch labs, and 91 offline CI tests.</b></p>
      <p>
        What This Project Is (In Plain English)
