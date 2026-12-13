@@ -250,7 +250,7 @@ Hiring for **Healthcare AI, Medical AI, or Clinical Decision Support**?
     </td>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack">EU Trustworthy LLM Stack</a></h3>
-      <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack"><img src="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack/blob/main/docs/overview/EU%20Trustworthy%20LLM%20Stack.png" alt="Spam detection project cover" /></a>
+      <a href="https://github.com/saberfazliahmadi/eu-trustworthy-llm-stack"><img src="docs/overview/eu_trustworthy_llm_stack_flow.gif" alt="How to Stop AI Hallucinations, Attacks &amp; Bias — 5-Layer Safety Blueprint (EU Trustworthy LLM Stack)" ></a>
       <p><b>Open-source reference stack for a fictional EU AI Act (Annex III) HR assistant in FastAPI: 5-layer safety guardrails, RAG fact-checking, fairness & red-team audits, PyTorch labs, and 91 offline CI tests.</b></p>
      <p>
        What This Project Is (In Plain English)
