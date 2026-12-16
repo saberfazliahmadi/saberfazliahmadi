@@ -45,7 +45,7 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 
 | | |
 |---|---|
-| 💼 **Now** | Student Research Assistant (HiWi), Institute of Photonics, TUHH: machine learning for hyperspectral metasurface data |
+| 💼 **Now** | Student Research Assistant (HiWi) |
 | 🏗 **Before** | Founder & engineer of **[MatabeOnline](https://matabeonline.com)**, an AI-powered clinic management SaaS (2015–2024) |
 | 🎓 **Education** | M.Sc. Intelligent Adaptive Systems, Universität Hamburg *(in progress)* · M.Sc. IT Management · B.Sc. Electrical Engineering |
 | 📚 **Research** | IEEE TPDS journal article (**211+ citations**) · 2 single-author books (2024) · **218+** Google Scholar citations |
@@ -189,7 +189,7 @@ Every project below runs offline with one command, ships with CI tests, and stat
 
 ## 💼 Experience
 
-**Student Research Assistant (HiWi)** · Institute of Photonics, Hamburg University of Technology (TUHH) · *12/2026 – present*<br/>
+**Student Research Assistant (HiWi)** · *01/2027 – present*<br/>
 Machine learning for hyperspectral metasurface data.
 
 **Research Assistant (HiWi)** · Universität Hamburg · *06/2026 – 08/2026*<br/>
@@ -251,7 +251,7 @@ I care most about **AI that holds up where decisions carry weight**, such as hos
 | 🧠 **Applied NLP & LLMs** | RAG · structured information extraction · domain adaptation · evaluation beyond a single score |
 | 🛡 **Trustworthy AI** | Calibration · abstention · guardrails · neuro-symbolic verification · human-in-the-loop review |
 | 🏥 **Clinical AI** | Decision support · medical text mining · guideline-to-checklist pipelines |
-| 🔭 **ML for science** | Hyperspectral and photonics data (current HiWi at TUHH) |
+| 🔭 **ML for science** | Hyperspectral and photonics data |
 | 📊 **Data-centric AI** | Dataset quality · annotation workflows · reproducible benchmarks |
 
 **What I bring to a research group:** experiments and evaluation sets, reproducible data pipelines, literature reviews and academic writing, and working prototypes built from research ideas.
