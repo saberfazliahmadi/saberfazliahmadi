@@ -47,7 +47,7 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
   <tr><td width="140">💼 <b>Now</b></td><td>Building open-source, verifiable AI systems (below) · incoming Student Research Assistant (HiWi) from 01/2027: machine learning for hyperspectral metasurface data</td></tr>
   <tr><td>🏗 <b>Before</b></td><td>Founder &amp; engineer of <b><a href="https://matabeonline.com">MatabeOnline</a></b>, an AI-powered clinic management SaaS (2015–2024)</td></tr>
   <tr><td>🎓 <b>Education</b></td><td>M.Sc. Intelligent Adaptive Systems, Universität Hamburg <i>(in progress)</i> · M.Sc. IT Management · B.Sc. Electrical Engineering</td></tr>
-  <tr><td>📚 <b>Research</b></td><td>IEEE TPDS journal article (<b>211+ citations</b>) · 2 single-author books (2024) · <b>218+</b> Google Scholar citations</td></tr>
+  <tr><td>📚 <b>Research</b></td><td>IEEE TPDS journal article (<b>211+ citations</b>) · ICCMIT'19 conference paper · 2 single-author books (2024) · <b>218+</b> Google Scholar citations</td></tr>
   <tr><td>🧠 <b>Focus</b></td><td>RAG · LLM agents with symbolic verification · guardrails &amp; evaluation · clinical decision support · EU AI Act–aware design</td></tr>
   <tr><td>🛠 <b>Core stack</b></td><td>Python · FastAPI · PyTorch · LangGraph · pgvector · React + TypeScript · Laravel + PHP · Docker</td></tr>
   <tr><td>🌍 <b>Languages</b></td><td>English C1 (working language) · German A2 (learning) · Persian (native)</td></tr>
@@ -129,7 +129,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/clinguard-laya-rag">ClinGuard-RAG</a></h3>
       <a href="https://github.com/saberfazliahmadi/clinguard-laya-rag"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png" width="100%" alt="ClinGuard-RAG cover" /></a>
-      <p><b>Calibrated safety layer for clinical RAG: catches emergencies and prompt attacks, warns when guidelines conflict, and abstains when evidence is missing. Uses small "System-1" decision models (Laya, Jev) instead of a chat LLM.</b></p>
+      <p><b>Calibrated safety layer for clinical RAG: catches emergencies and prompt attacks, warns when guidelines conflict, and abstains when evidence is missing. Its checks use small "System-1" decision models (Laya, Jev) instead of an LLM judge.</b></p>
       <ul>
         <li>On 10 held-out cases: <b>10/10</b> correct decisions and <b>0/5</b> unsafe claims leaked (no-guard baseline: 4/10 and 5/5)</li>
         <li>Temperature calibration, bidirectional debiasing, fail-closed clients, 93% test coverage</li>
@@ -196,8 +196,9 @@ Machine learning for hyperspectral metasurface data.
 Built and maintained data pipelines and API services for academic research.
 
 **Founder & Engineer** · [MatabeOnline](https://matabeonline.com), AI-powered clinic management SaaS · *2015 – 2024*<br/>
-Built the product end to end and ran the business around it: SEO, marketing, sales and customer support.
-My engineering focus moved **Frontend → Backend → AI → Full-Stack**, which taught me every layer of a real AI product and which trade-offs matter in production.
+Built the product end to end and ran the business around it.<br/>
+**2015 – 2021:** product and operations as the platform grew, including SEO, marketing, sales and customer support.<br/>
+**2021 – 2024:** hands-on engineering through every layer, **Frontend → Backend → AI → Full-Stack** (details below), which taught me which trade-offs matter in production.
 
 <details>
 <summary><b>🧩 Full-Stack (React + Laravel)</b> · 03/2024 – 09/2024</summary>
@@ -251,7 +252,7 @@ I care most about **AI that holds up where decisions carry weight**, such as hos
 | 🧠 **Applied NLP & LLMs** | RAG · structured information extraction · domain adaptation · evaluation beyond a single score |
 | 🛡 **Trustworthy AI** | Calibration · abstention · guardrails · neuro-symbolic verification · human-in-the-loop review |
 | 🏥 **Clinical AI** | Decision support · medical text mining · guideline-to-checklist pipelines |
-| 🔭 **ML for science** | Hyperspectral and photonics data |
+| 🔭 **ML for science** | Hyperspectral and photonics data (HiWi starting 01/2027) |
 | 📊 **Data-centric AI** | Dataset quality · annotation workflows · reproducible benchmarks |
 
 **What I bring to a research group:** experiments and evaluation sets, reproducible data pipelines, literature reviews and academic writing, and working prototypes built from research ideas.
@@ -264,16 +265,17 @@ I care most about **AI that holds up where decisions carry weight**, such as hos
       Faragardi, H. R., Sedghpour, M. R. S., <b>Fazliahmadi, S.</b>, Fahringer, T., &amp; Rasouli, N.<br/>
       <i>IEEE Transactions on Parallel and Distributed Systems</i>, 31(6), 1239–1254, 2020.<br/>
       <a href="https://scholar.google.com/citations?user=iWYg-9kAAAAJ&hl=en"><img src="https://img.shields.io/badge/Cited%20by-211%2B-22C55E?style=flat-square" alt="Cited by 211+" /></a>
-      <img src="https://img.shields.io/badge/Journal-IEEE%20TPDS-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE TPDS" />
+      <a href="https://doi.org/10.1109/TPDS.2019.2961098"><img src="https://img.shields.io/badge/Read-IEEE%20Xplore-00629B?style=flat-square&logo=ieee&logoColor=white" alt="Read on IEEE Xplore (DOI 10.1109/TPDS.2019.2961098)" /></a>
     </td>
   </tr>
   <tr>
     <td>📄</td>
     <td>
-      <b>ISeCure: Workflow Security in Distributed Systems</b><br/>
-      Mousavi, S. K., <b>Fazliahmadi, S.</b>, Rasouli, N., Faragardi, H. R., Fotouhi, H., et al.<br/>
-      <i>International Conference on Communication, Management and Information Technology</i>, 2019.<br/>
-      <img src="https://img.shields.io/badge/Cited%20by-7-4F8EF7?style=flat-square" alt="Cited by 7" />
+      <b>A Budget-Constrained Placement of Controller Nodes for Maximizing the Network Performance in SDN-Enabled WSNs</b><br/>
+      Mousavi, S. K., <b>Fazliahmadi, S.</b>, Rasouli, N., Faragardi, H. R., Fotouhi, H., &amp; Fahringer, T.<br/>
+      <i>5th International Conference on Communication, Management and Information Technology (ICCMIT'19)</i>, Vienna, 2019.<br/>
+      <a href="https://scholar.google.com/citations?user=iWYg-9kAAAAJ&hl=en"><img src="https://img.shields.io/badge/Cited%20by-7-4F8EF7?style=flat-square" alt="Cited by 7" /></a>
+      <a href="https://www.es.mdu.se/pdf_publications/5543.pdf"><img src="https://img.shields.io/badge/Read-PDF-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Read the PDF" /></a>
     </td>
   </tr>
   <tr>
