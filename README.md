@@ -7,7 +7,7 @@
 </a>
 
 <a href="https://github.com/saberfazliahmadi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=900&color=4F8EF7&center=true&vCenter=true&width=920&lines=Applied+AI+Engineer+%C2%B7+LLM+%C2%B7+RAG+%C2%B7+Agents;Founder-engineer+%C2%B7+9+years+of+clinic+software;Deterministic+checks+first%2C+LLM+second;Measured%2C+tested%2C+explainable+AI" alt="Applied AI Engineer · LLM · RAG · Agents" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=900&color=4F8EF7&center=true&vCenter=true&width=920&lines=LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Guardrails;Founder-engineer+%C2%B7+9+years+of+clinic+software;Deterministic+checks+first%2C+LLM+second;Measured%2C+tested%2C+explainable+AI" alt="LLMs · RAG · Agents · Guardrails" />
 </a>
 
 <p>
@@ -43,16 +43,16 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 
 ## 🎯 At a Glance
 
-| | |
-|---|---|
-| 💼 **Now** | Student Research Assistant (HiWi) |
-| 🏗 **Before** | Founder & engineer of **[MatabeOnline](https://matabeonline.com)**, an AI-powered clinic management SaaS (2015–2024) |
-| 🎓 **Education** | M.Sc. Intelligent Adaptive Systems, Universität Hamburg *(in progress)* · M.Sc. IT Management · B.Sc. Electrical Engineering |
-| 📚 **Research** | IEEE TPDS journal article (**211+ citations**) · 2 single-author books (2024) · **218+** Google Scholar citations |
-| 🧠 **Focus** | RAG · LLM agents with symbolic verification · guardrails & evaluation · clinical decision support · EU AI Act–aware design |
-| 🛠 **Core stack** | Python · FastAPI · PyTorch · LangGraph · pgvector · React + TypeScript · Laravel + PHP · Docker |
-| 🌍 **Languages** | English C1 (working language) · German A2 (learning) · Persian (native) |
-| ✅ **Open to** | Applied AI / Forward-Deployed Engineer · Full-Stack AI Engineer · Research Software Engineer · PhD in AI/NLP — Hamburg, Berlin or remote in Germany |
+<table>
+  <tr><td width="140">💼 <b>Now</b></td><td>Building open-source, verifiable AI systems (below) · incoming Student Research Assistant (HiWi) from 01/2027: machine learning for hyperspectral metasurface data</td></tr>
+  <tr><td>🏗 <b>Before</b></td><td>Founder &amp; engineer of <b><a href="https://matabeonline.com">MatabeOnline</a></b>, an AI-powered clinic management SaaS (2015–2024)</td></tr>
+  <tr><td>🎓 <b>Education</b></td><td>M.Sc. Intelligent Adaptive Systems, Universität Hamburg <i>(in progress)</i> · M.Sc. IT Management · B.Sc. Electrical Engineering</td></tr>
+  <tr><td>📚 <b>Research</b></td><td>IEEE TPDS journal article (<b>211+ citations</b>) · 2 single-author books (2024) · <b>218+</b> Google Scholar citations</td></tr>
+  <tr><td>🧠 <b>Focus</b></td><td>RAG · LLM agents with symbolic verification · guardrails &amp; evaluation · clinical decision support · EU AI Act–aware design</td></tr>
+  <tr><td>🛠 <b>Core stack</b></td><td>Python · FastAPI · PyTorch · LangGraph · pgvector · React + TypeScript · Laravel + PHP · Docker</td></tr>
+  <tr><td>🌍 <b>Languages</b></td><td>English C1 (working language) · German A2 (learning) · Persian (native)</td></tr>
+  <tr><td>✅ <b>Open to</b></td><td>Applied AI / Forward-Deployed Engineer · Full-Stack AI Engineer · Research Software Engineer · PhD in AI/NLP — Hamburg, Berlin or remote in Germany</td></tr>
+</table>
 
 **Short on time?**
 💼 *Hiring for AI or full-stack roles* → [Projects](#-featured-projects) and [Experience](#-experience) ·
@@ -63,9 +63,9 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 
 ## 🚀 Featured Projects
 
-Every project below runs offline with one command, ships with CI tests, and states how its numbers were measured.
-
 ### Verifiable LLM systems
+
+All four ship with CI tests and state exactly how their numbers were measured.
 
 <table>
   <tr>
@@ -189,7 +189,7 @@ Every project below runs offline with one command, ships with CI tests, and stat
 
 ## 💼 Experience
 
-**Student Research Assistant (HiWi)** · *01/2027 – present*<br/>
+**Student Research Assistant (HiWi)** · *incoming, from 01/2027*<br/>
 Machine learning for hyperspectral metasurface data.
 
 **Research Assistant (HiWi)** · Universität Hamburg · *06/2026 – 08/2026*<br/>
