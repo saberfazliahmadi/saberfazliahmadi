@@ -3,12 +3,17 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 
 <a href="https://github.com/saberfazliahmadi">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Saber%20Fazliahmadi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Applied%20AI%20Engineer%20%C2%B7%20LLM%20%C2%B7%20RAG%20%C2%B7%20Healthcare%20AI&descSize=18&descAlignY=58&animation=fadeIn" alt="Saber Fazliahmadi: Applied AI Engineer, LLM, RAG, Healthcare AI" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=210&section=header&text=Saber%20Fazliahmadi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Applied%20AI%20Engineer%20%C2%B7%20LLM%20%C2%B7%20RAG%20%C2%B7%20Healthcare%20AI&descSize=18&descAlignY=58&animation=fadeIn" alt="Saber Fazliahmadi: Applied AI Engineer, LLM, RAG, Healthcare AI" />
 </a>
 
 <a href="https://github.com/saberfazliahmadi">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=900&color=4F8EF7&center=true&vCenter=true&width=920&lines=LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Guardrails;Founder-engineer+%C2%B7+9+years+of+clinic+software;Deterministic+checks+first%2C+LLM+second;Measured%2C+tested%2C+explainable+AI" alt="LLMs · RAG · Agents · Guardrails" />
 </a>
+
+### I turn AI research into software people can trust in production.
+
+Founder-engineer with **9 years building clinic software** (frontend → backend → ML → full-stack), now doing an M.Sc. in Intelligent Adaptive Systems at Universität Hamburg.<br/>
+My rule: **let deterministic checks verify what can be verified, let the LLM do only what it is good at, and measure everything.**
 
 <p>
   <a href="https://scholar.google.com/citations?user=iWYg-9kAAAAJ&hl=en">
@@ -22,16 +27,10 @@
 <p>
   <a href="https://www.linkedin.com/in/saberfazliahmadi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:saber.fazliahmadi@studium.uni-hamburg.de"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://scholar.google.com/citations?user=iWYg-9kAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://www.researchgate.net/profile/Saber-Fazliahmadi"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
   <a href="https://www.kaggle.com/saberfazliahmadi"><img src="https://img.shields.io/badge/Kaggle-Notebooks-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="https://www.youtube.com/@saberfazliahmadi"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
-
-### I turn AI research into software people can trust in production.
-
-Founder-engineer with **9 years building clinic software** (frontend → backend → ML → full-stack), now doing an M.Sc. in Intelligent Adaptive Systems at Universität Hamburg.<br/>
-My rule: **let deterministic checks verify what can be verified, let the LLM do only what it is good at, and measure everything.**
 
 <sub><i>Came here from LinkedIn? Welcome. Look around, ⭐ star what's useful, and follow for new projects.</i></sub>
 
@@ -87,11 +86,11 @@ All four ship with CI tests and state exactly how their numbers were measured.
       <a href="https://github.com/saberfazliahmadi/neurosymbolic-llm-orchestrator"><img src="https://raw.githubusercontent.com/saberfazliahmadi/neurosymbolic-llm-orchestrator/main/docs/assets/neurosymbolic_flow.gif" width="100%" alt="Why AI agents fail in production and how a symbolic verifier fixes it (NeuroSymbolic LLM Orchestrator)" /></a>
       <p><b>Agent for DACH logistics and SLA compliance (German + English). The LLM only parses text into a typed frame; Horn-logic rules, Allen temporal reasoning and HTN/POP/A* planning verify everything before a tool runs.</b></p>
       <ul>
-        <li>Compliance verification <b>33% → 100%</b> and valid tool plans <b>33% → 100%</b> vs. a pure-LLM baseline</li>
-        <li><b>100%</b> of decisions come with an explainable audit proof</li>
-        <li>RL tier router: <b>72.6% lower</b> simulated LLM cost</li>
+        <li>Compliance verification <b>33% → 100%</b> and valid tool plans <b>33% → 100%</b> vs. a simulated single-pass LLM baseline</li>
+        <li><b>100%</b> of decisions come with an explainable audit proof; <b>217 tests</b> run in CI</li>
+        <li>RL tier router: <b>72.6% lower</b> simulated LLM cost, at 93.7% expected first-pass success</li>
       </ul>
-      <sub>Small offline benchmark (6–24 cases per metric) with a deterministic stand-in for the LLM.<br/>
+      <sub>30 hand-labeled offline scenarios (6–24 cases per metric). They test the symbolic layer with stand-ins for the LLM, not a live model.<br/>
       <b>Stack:</b> Python · FastAPI · Pydantic · Q-learning / PPO · Behavior Trees · XAI console</sub>
     </td>
   </tr>
@@ -102,10 +101,10 @@ All four ship with CI tests and state exactly how their numbers were measured.
       <p><b>Deterministic-first visual QA for machined parts: classical CV verifies what it can, small attention CNNs classify and explain, visual RAG recalls past defects, and an LLM only writes up verified evidence.</b></p>
       <ul>
         <li>CNN accuracy <b>86.0% → 98.3%</b> with the classical CV gate (same 46k-parameter model)</li>
-        <li><b>−91%</b> Vision-LLM image tokens through ROI cropping</li>
-        <li><b>98.5%</b> accuracy on automatic decisions; uncertain parts go to manual review</li>
+        <li><b>−91%</b> estimated Vision-LLM image tokens on defective parts through ROI cropping</li>
+        <li>End to end on 160 parts: <b>85%</b> decided automatically with <b>98.5%</b> accuracy, 15% sent to manual review</li>
       </ul>
-      <sub>Synthetic, procedurally generated images; runs on CPU, offline.<br/>
+      <sub>Synthetic, procedurally generated images and a mock LLM; runs on CPU, offline.<br/>
       <b>Stack:</b> PyTorch · OpenCV · Grad-CAM · FastAPI · Ollama · Docker</sub>
     </td>
     <td width="50%" valign="top">
@@ -113,11 +112,12 @@ All four ship with CI tests and state exactly how their numbers were measured.
       <a href="https://github.com/saberfazliahmadi/rag-document-qa"><img src="https://raw.githubusercontent.com/saberfazliahmadi/rag-document-qa/main/assets/rag-blueprint-banner.png" width="100%" alt="RAG blueprint: private documents become source-backed answers (RAG Document Q&amp;A)" /></a>
       <p><b>Evaluation-first RAG over your own PDF, DOCX and TXT files: source-cited answers plus a retrieval trace for every question.</b></p>
       <ul>
-        <li>Hybrid search (BM25 + dense): hit rate <b>0.96 → 1.00</b></li>
-        <li>Re-ranking: MRR <b>0.87 → 0.92</b>, with a written post-mortem of the one question it broke</li>
+        <li>Hybrid search (BM25 + dense): hit rate <b>0.96 → 1.00</b>, MRR <b>0.77 → 0.87</b></li>
+        <li>Re-ranking: MRR <b>0.87 → 0.92</b>, but hit rate back to 0.96. I wrote up why: <a href="https://github.com/saberfazliahmadi/rag-document-qa/blob/main/docs/anatomy-of-a-retrieval-failure.md">Anatomy of a Retrieval Failure</a></li>
         <li>CI fails any change that drops retrieval below measured thresholds</li>
       </ul>
-      <sub><b>Stack:</b> Python · ChromaDB · FastAPI · Streamlit · OpenRouter</sub>
+      <sub>25 labeled questions on a fixed 41-chunk corpus; the metrics need no LLM.<br/>
+      <b>Stack:</b> Python · ChromaDB · FastAPI · Streamlit · OpenRouter</sub>
     </td>
   </tr>
 </table>
@@ -129,12 +129,12 @@ All four ship with CI tests and state exactly how their numbers were measured.
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/clinguard-laya-rag">ClinGuard-RAG</a></h3>
       <a href="https://github.com/saberfazliahmadi/clinguard-laya-rag"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png" width="100%" alt="ClinGuard-RAG cover" /></a>
-      <p><b>Calibrated safety layer for clinical RAG: catches emergencies and prompt attacks, warns when guidelines conflict, and abstains when evidence is missing. Its checks use small "System-1" decision models (Laya, Jev) instead of an LLM judge.</b></p>
+      <p><b>Calibrated safety layer for clinical RAG: catches emergencies and prompt attacks, warns when guidelines conflict, and abstains when evidence is missing. Its checks are built for small "System-1" decision models (Laya, Jev) instead of an LLM judge.</b></p>
       <ul>
-        <li>On 10 held-out cases: <b>10/10</b> correct decisions and <b>0/5</b> unsafe claims leaked (no-guard baseline: 4/10 and 5/5)</li>
+        <li>On 10 held-out cases with saved probability scores: <b>10/10</b> correct decisions and <b>0/5</b> unsafe claims leaked (no-guard baseline: 4/10 and 5/5)</li>
         <li>Temperature calibration, bidirectional debiasing, fail-closed clients, 93% test coverage</li>
       </ul>
-      <sub>Educational demo on public guideline excerpts (WHO, KDIGO, ESC, ADA); not a medical device.<br/>
+      <sub>Tests the decision logic offline, not a live model. Educational demo on 10 short guideline excerpts (WHO, KDIGO, ESC, ADA); not a medical device.<br/>
       <b>Stack:</b> Python · Laya · pytest · mypy · Docker</sub>
     </td>
     <td width="50%" valign="top">
@@ -156,15 +156,16 @@ All four ship with CI tests and state exactly how their numbers were measured.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saberfazliahmadi/clinic-management-software">MatabeOnline Clinic Platform</a></h3>
+      <h3><a href="https://matabeonline.com">MatabeOnline Clinic Platform</a></h3>
       <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/images/Architecting_the_Intelligent_Clinic_Slide_1.png" width="100%" alt="MatabeOnline: architecting the intelligent clinic" /></a>
       <p><b>AI-powered clinic management SaaS that I founded and built end to end, used by real clinics from 2015 to 2024.</b></p>
       <ul>
-        <li>Every layer: React + TypeScript UI, Laravel backend, Python ML services behind FastAPI</li>
+        <li>Full product, every layer: React + TypeScript UI, Laravel backend, Python ML services behind FastAPI</li>
         <li>Clinical decision support aimed at reducing medication errors</li>
         <li>Multi-tenant design · RBAC · JWT · query optimization</li>
+        <li><b>Public code:</b> <a href="https://github.com/saberfazliahmadi/clinic-management-software">the Laravel 8 core</a> (patients, appointments, billing, user roles). The React UI and AI services are not in that repo.</li>
       </ul>
-      <sub><b>Stack:</b> React · TypeScript · Laravel · PHP · Python · MySQL · Redis · <a href="https://matabeonline.com">matabeonline.com</a></sub>
+      <sub><b>Stack:</b> React · TypeScript · Laravel · PHP · Python · MySQL · Redis</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live">EU Tech &amp; AI Jobs: Live</a></h3>
@@ -279,18 +280,12 @@ I care most about **AI that holds up where decisions carry weight**, such as hos
     </td>
   </tr>
   <tr>
-    <td>📄</td>
-    <td><b>The Impact of a Clinical Decision Support System on Drug-Interaction Detection</b>: how decision support helps doctors find drug interactions.</td>
-  </tr>
-  <tr>
-    <td>📄</td>
-    <td><b>Reducing Medical Errors via Integrated Information Systems in Outpatient Clinics</b>: how integrated software helps clinics make fewer medical errors.</td>
-  </tr>
-  <tr>
     <td>📖</td>
     <td><b>How Robots Work</b> (2024) · <b>Information Age in Plain Language</b> (2024): two single-author books on robotics, AI and information technology.</td>
   </tr>
 </table>
+
+**Earlier papers on clinical software:** *The Impact of a Clinical Decision Support System on Drug-Interaction Detection* · *Reducing Medical Errors via Integrated Information Systems in Outpatient Clinics*
 
 <p>
   <a href="https://scholar.google.com/citations?user=iWYg-9kAAAAJ&hl=en"><img src="https://img.shields.io/badge/Full%20list%20on-Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Full list on Google Scholar" /></a>
@@ -329,6 +324,6 @@ If something here helped you, **follow** the profile and ⭐ **star** the repo. 
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=saberfazliahmadi&style=flat-square&color=4F8EF7&label=Profile+views" alt="Profile views" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=100&section=footer" alt="" />
 
 </div>
