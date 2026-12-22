@@ -43,7 +43,7 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 ## 🎯 At a Glance
 
 <table>
-  <tr><td width="140">💼 <b>Now</b></td><td>Building open-source, verifiable AI systems (below) · incoming Student Research Assistant (HiWi) from 01/2027: machine learning for hyperspectral metasurface data</td></tr>
+  <tr><td width="140">💼 <b>Now</b></td><td>Building open-source, verifiable AI systems (below) · Student Research Assistant (HiWi)</td></tr>
   <tr><td>🏗 <b>Before</b></td><td>Founder &amp; engineer of <b><a href="https://matabeonline.com">MatabeOnline</a></b>, an AI-powered clinic management SaaS (2015–2024)</td></tr>
   <tr><td>🎓 <b>Education</b></td><td>M.Sc. Intelligent Adaptive Systems, Universität Hamburg <i>(in progress)</i> · M.Sc. IT Management · B.Sc. Electrical Engineering</td></tr>
   <tr><td>📚 <b>Research</b></td><td>IEEE TPDS journal article (<b>211+ citations</b>) · ICCMIT'19 conference paper · 2 single-author books (2024) · <b>218+</b> Google Scholar citations</td></tr>
@@ -190,8 +190,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
 
 ## 💼 Experience
 
-**Student Research Assistant (HiWi)** · *incoming, from 01/2027*<br/>
-Machine learning for hyperspectral metasurface data.
+**Student Research Assistant (HiWi)** · *incoming, from 02/2027*<br/>
 
 **Research Assistant (HiWi)** · Universität Hamburg · *06/2026 – 08/2026*<br/>
 Supported the development and maintenance of data pipelines and API services for academic research.
