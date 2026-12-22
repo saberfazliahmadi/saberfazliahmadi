@@ -7,12 +7,12 @@
 </a>
 
 <a href="https://github.com/saberfazliahmadi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=900&color=4F8EF7&center=true&vCenter=true&width=920&lines=LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Guardrails;Founder-engineer+%C2%B7+9+years+of+clinic+software;Deterministic+checks+first%2C+LLM+second;Measured%2C+tested%2C+explainable+AI" alt="LLMs · RAG · Agents · Guardrails" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=900&color=4F8EF7&center=true&vCenter=true&width=920&lines=LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Guardrails;Founder-engineer+%C2%B7+6+years+in+healthcare+tech;Deterministic+checks+first%2C+LLM+second;Measured%2C+tested%2C+explainable+AI" alt="LLMs · RAG · Agents · Guardrails" />
 </a>
 
 ### I turn AI research into software people can trust in production.
 
-Founder-engineer with **9 years building clinic software** (frontend → backend → ML → full-stack), now doing an M.Sc. in Intelligent Adaptive Systems at Universität Hamburg.<br/>
+Founder-engineer with **six years in healthcare technology, the last three as a hands-on software and AI engineer** (frontend → backend → ML → full-stack), now doing an M.Sc. in Intelligent Adaptive Systems at Universität Hamburg.<br/>
 My rule: **let deterministic checks verify what can be verified, let the LLM do only what it is good at, and measure everything.**
 
 <p>
@@ -25,7 +25,7 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/saberfazliahmadi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/saberfazliahmadi/"><img src="https://img.shields.io/badge/LinkedIn-26K%20followers-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: 26K followers" /></a>
   <a href="mailto:saber.fazliahmadi@studium.uni-hamburg.de"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.researchgate.net/profile/Saber-Fazliahmadi"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
   <a href="https://www.kaggle.com/saberfazliahmadi"><img src="https://img.shields.io/badge/Kaggle-Notebooks-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
@@ -140,13 +140,13 @@ All four ship with CI tests and state exactly how their numbers were measured.
     <td width="50%" valign="top">
       <h3>AI Checklist Factory <sub><i>· private repo</i></sub></h3>
       <img src="https://raw.githubusercontent.com/saberfazliahmadi/spam-detection-tfidf/main/images/Clinical_AI_Checklist_Factory.png" width="100%" alt="AI Checklist Factory: automated knowledge extraction from German medical guidelines" />
-      <p><b>M.Sc. team research prototype with UKE Hamburg: turns long German clinical guideline PDFs into evidence-linked medication checklists that doctors review.</b></p>
+      <p><b>M.Sc. team research prototype with a leading German university medical center: turns long German clinical guideline PDFs into evidence-linked medication checklists that doctors review.</b></p>
       <ul>
         <li>Every extracted rule links back to its source page and highlighted passage</li>
         <li>Human-in-the-loop review (accept / refine / reject) with a full audit trail</li>
-        <li>OCR for German medical PDFs; no patient data processed</li>
+        <li>Layout-aware PDF parsing plus a vision-language model, so rules inside tables are read too; no patient data processed</li>
       </ul>
-      <sub><b>Stack:</b> FastAPI · Streamlit · PaddleOCR · LangGraph · pgvector · Ragas · LiteLLM</sub>
+      <sub><b>Stack:</b> Python · FastAPI · Docling · Qwen2.5-VL · PyMuPDF · SQLite</sub>
     </td>
   </tr>
 </table>
@@ -158,14 +158,14 @@ All four ship with CI tests and state exactly how their numbers were measured.
     <td width="50%" valign="top">
       <h3><a href="https://matabeonline.com">MatabeOnline Clinic Platform</a></h3>
       <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/images/Architecting_the_Intelligent_Clinic_Slide_1.png" width="100%" alt="MatabeOnline: architecting the intelligent clinic" /></a>
-      <p><b>AI-powered clinic management SaaS that I founded and built end to end, used by real clinics from 2015 to 2024.</b></p>
+      <p><b>AI-powered clinic management SaaS that I founded and built end to end, used by real clinics.</b></p>
       <ul>
         <li>Full product, every layer: React + TypeScript UI, Laravel backend, Python ML services behind FastAPI</li>
         <li>Clinical decision support aimed at reducing medication errors</li>
         <li>Multi-tenant design · RBAC · JWT · query optimization</li>
         <li><b>Public code:</b> <a href="https://github.com/saberfazliahmadi/clinic-management-software">the Laravel 8 core</a> (patients, appointments, billing, user roles). The React UI and AI services are not in that repo.</li>
       </ul>
-      <sub><b>Stack:</b> React · TypeScript · Laravel · PHP · Python · MySQL · Redis</sub>
+      <sub><b>Stack:</b> React · TypeScript · Laravel · PHP · Python · MySQL · PostgreSQL · Redis</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live">EU Tech &amp; AI Jobs: Live</a></h3>
@@ -194,12 +194,12 @@ All four ship with CI tests and state exactly how their numbers were measured.
 Machine learning for hyperspectral metasurface data.
 
 **Research Assistant (HiWi)** · Universität Hamburg · *06/2026 – 08/2026*<br/>
-Built and maintained data pipelines and API services for academic research.
+Supported the development and maintenance of data pipelines and API services for academic research.
 
 **Founder & Engineer** · [MatabeOnline](https://matabeonline.com), AI-powered clinic management SaaS · *2015 – 2024*<br/>
 Built the product end to end and ran the business around it.<br/>
-**2015 – 2021:** product and operations as the platform grew, including SEO, marketing, sales and customer support.<br/>
-**2021 – 2024:** hands-on engineering through every layer, **Frontend → Backend → AI → Full-Stack** (details below), which taught me which trade-offs matter in production.
+**2021 – 2024:** hands-on engineering through every layer, **Frontend → Backend → AI → Full-Stack** (details below), which taught me which trade-offs matter in production.<br/>
+**2015 – 2021:** earlier work in electronics, sales analysis, marketing and customer support.
 
 <details>
 <summary><b>🧩 Full-Stack (React + Laravel)</b> · 03/2024 – 09/2024</summary>
@@ -215,11 +215,11 @@ Built the product end to end and ran the business around it.<br/>
 <details>
 <summary><b>🧠 AI Engineering</b> · 09/2023 – 03/2024</summary>
 
-- Raised downstream model accuracy by **18%** with ETL pipelines for heterogeneous clinical data (structured EHRs + semi-structured notes) in Pandas, NumPy and scikit-learn.
+- Built a **drug-interaction detection model** used by clinics in production, and raised its accuracy by **18%** with ETL pipelines for heterogeneous clinical data (structured EHRs + semi-structured notes) in Pandas, NumPy and scikit-learn.
 - Deployed models as real-time REST endpoints behind a **FastAPI** service, replacing offline notebooks.
 - Contributed to clinical decision support aimed at **medication-error reduction**, under strict regulatory constraints.
 - Ran the full ML lifecycle: feature engineering, training pipelines, tuning, evaluation, versioning and drift monitoring.
-- Containerized AI services with **Docker** for reproducible deployment into the Laravel/PostgreSQL stack.
+- Containerized AI services with **Docker** for reproducible deployment into the existing Laravel stack.
 
 </details>
 
@@ -227,8 +227,8 @@ Built the product end to end and ran the business around it.<br/>
 <summary><b>🛠 Backend (PHP + Laravel)</b> · 09/2022 – 09/2023</summary>
 
 - Refactored the backend in Laravel 8 using Clean Code and SOLID principles.
-- Optimized SQL queries: database performance improved by **15%**.
-- Wrote PHPUnit tests, cutting maintenance time.
+- Optimized SQL queries: database performance improved by **15%**; chunked database operations cut server RAM use by **25%**.
+- Wrote **64 automated tests** with PHPUnit, cutting maintenance time.
 - Applied Repository, Strategy, Factory and Observer patterns for testability.
 
 </details>
