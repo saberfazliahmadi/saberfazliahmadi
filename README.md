@@ -43,7 +43,7 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 ## 🎯 At a Glance
 
 <table>
-  <tr><td width="140">💼 <b>Now</b></td><td>Building open-source, verifiable AI systems (below) · Student Research Assistant (HiWi)</td></tr>
+  <tr><td width="140">💼 <b>Now</b></td><td>Building open-source, verifiable AI systems (below) · incoming Student Research Assistant (HiWi), from 02/2027</td></tr>
   <tr><td>🏗 <b>Before</b></td><td>Founder &amp; engineer of <b><a href="https://matabeonline.com">MatabeOnline</a></b>, an AI-powered clinic management SaaS (2015–2024)</td></tr>
   <tr><td>🎓 <b>Education</b></td><td>M.Sc. Intelligent Adaptive Systems, Universität Hamburg <i>(in progress)</i> · M.Sc. IT Management · B.Sc. Electrical Engineering</td></tr>
   <tr><td>📚 <b>Research</b></td><td>IEEE TPDS journal article (<b>211+ citations</b>) · ICCMIT'19 conference paper · 2 single-author books (2024) · <b>218+</b> Google Scholar citations</td></tr>
@@ -64,7 +64,7 @@ My rule: **let deterministic checks verify what can be verified, let the LLM do 
 
 ### Verifiable LLM systems
 
-All four ship with CI tests and state exactly how their numbers were measured.
+All four are tested in CI (**400+ tests** in total) and state exactly how their numbers were measured.
 
 <table>
   <tr>
@@ -76,7 +76,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
         <li>Red-team attack success rate <b>0.971 → 0.029</b> (34 attacks)</li>
         <li>Hallucinated facts <b>88.5% → 12.8%</b> with grounded RAG</li>
         <li>Worst-group screening accuracy <b>0.700 → 0.950</b> after blind screening</li>
-        <li><b>91 tests</b> in a CI trust gate that blocks any regression</li>
+        <li><b>91 tests</b> plus a CI trust gate: the build fails if attack success rises above 0.10 or the RAG fact score drops below 0.85</li>
       </ul>
       <sub>Measured offline (seed 42) with a seeded LLM simulator, a fictional employer and synthetic data.<br/>
       <b>Stack:</b> Python · FastAPI · PyTorch · RAG · GitHub Actions</sub>
@@ -102,7 +102,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
       <ul>
         <li>CNN accuracy <b>86.0% → 98.3%</b> with the classical CV gate (same 46k-parameter model)</li>
         <li><b>−91%</b> estimated Vision-LLM image tokens on defective parts through ROI cropping</li>
-        <li>End to end on 160 parts: <b>85%</b> decided automatically with <b>98.5%</b> accuracy, 15% sent to manual review</li>
+        <li>End to end on 160 parts: <b>85%</b> decided automatically with <b>98.5%</b> accuracy, 15% sent to manual review; <b>80 tests</b> run in CI</li>
       </ul>
       <sub>Synthetic, procedurally generated images and a mock LLM; runs on CPU, offline.<br/>
       <b>Stack:</b> PyTorch · OpenCV · Grad-CAM · FastAPI · Ollama · Docker</sub>
@@ -114,7 +114,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
       <ul>
         <li>Hybrid search (BM25 + dense): hit rate <b>0.96 → 1.00</b>, MRR <b>0.77 → 0.87</b></li>
         <li>Re-ranking: MRR <b>0.87 → 0.92</b>, but hit rate back to 0.96. I wrote up why: <a href="https://github.com/saberfazliahmadi/rag-document-qa/blob/main/docs/anatomy-of-a-retrieval-failure.md">Anatomy of a Retrieval Failure</a></li>
-        <li>CI fails any change that drops retrieval below measured thresholds</li>
+        <li><b>37 tests</b> plus a CI retrieval gate: the build fails if hit rate drops below 0.90 or MRR below 0.85</li>
       </ul>
       <sub>25 labeled questions on a fixed 41-chunk corpus; the metrics need no LLM.<br/>
       <b>Stack:</b> Python · ChromaDB · FastAPI · Streamlit · OpenRouter</sub>
@@ -132,7 +132,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
       <p><b>Calibrated safety layer for clinical RAG: catches emergencies and prompt attacks, warns when guidelines conflict, and abstains when evidence is missing. Its checks are built for small "System-1" decision models (Laya, Jev) instead of an LLM judge.</b></p>
       <ul>
         <li>On 10 held-out cases with saved probability scores: <b>10/10</b> correct decisions and <b>0/5</b> unsafe claims leaked (no-guard baseline: 4/10 and 5/5)</li>
-        <li>Temperature calibration, bidirectional debiasing, fail-closed clients, 93% test coverage</li>
+        <li>Temperature calibration, bidirectional debiasing, fail-closed clients; <b>47 tests</b>, 93% coverage</li>
       </ul>
       <sub>Tests the decision logic offline, not a live model. Educational demo on 10 short guideline excerpts (WHO, KDIGO, ESC, ADA); not a medical device.<br/>
       <b>Stack:</b> Python · Laya · pytest · mypy · Docker</sub>
@@ -190,7 +190,7 @@ All four ship with CI tests and state exactly how their numbers were measured.
 
 ## 💼 Experience
 
-**Student Research Assistant (HiWi)** · *incoming, from 02/2027*<br/>
+**Student Research Assistant (HiWi)** · *incoming, from 02/2027*
 
 **Research Assistant (HiWi)** · Universität Hamburg · *06/2026 – 08/2026*<br/>
 Supported the development and maintenance of data pipelines and API services for academic research.
@@ -252,7 +252,7 @@ I care most about **AI that holds up where decisions carry weight**, such as hos
 | 🧠 **Applied NLP & LLMs** | RAG · structured information extraction · domain adaptation · evaluation beyond a single score |
 | 🛡 **Trustworthy AI** | Calibration · abstention · guardrails · neuro-symbolic verification · human-in-the-loop review |
 | 🏥 **Clinical AI** | Decision support · medical text mining · guideline-to-checklist pipelines |
-| 🔭 **ML for science** | Hyperspectral and photonics data (HiWi starting 01/2027) |
+| 🔭 **ML for science** | Hyperspectral and photonics data |
 | 📊 **Data-centric AI** | Dataset quality · annotation workflows · reproducible benchmarks |
 
 **What I bring to a research group:** experiments and evaluation sets, reproducible data pipelines, literature reviews and academic writing, and working prototypes built from research ideas.
