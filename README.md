@@ -109,7 +109,7 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/rag-document-qa">RAG Document Q&amp;A</a></h3>
-      <a href="https://github.com/saberfazliahmadi/rag-document-qa"><img src="https://raw.githubusercontent.com/saberfazliahmadi/rag-document-qa/main/assets/rag-blueprint-banner.png" width="100%" alt="RAG blueprint: private documents become source-backed answers (RAG Document Q&amp;A)" /></a>
+      <a href="https://github.com/saberfazliahmadi/rag-document-qa"><img src="https://raw.githubusercontent.com/saberfazliahmadi/rag-document-qa/main/assets/rag-hybrid-flow.gif" width="100%" alt="RAG blueprint: private documents become source-backed answers (RAG Document Q&amp;A)" /></a>
       <p><b>Evaluation-first RAG over your own PDF, DOCX and TXT files: source-cited answers plus a retrieval trace for every question.</b></p>
       <ul>
         <li>Hybrid search (BM25 + dense): hit rate <b>0.96 → 1.00</b>, MRR <b>0.77 → 0.87</b></li>
