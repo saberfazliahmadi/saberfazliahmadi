@@ -128,7 +128,7 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/saberfazliahmadi/clinguard-laya-rag">ClinGuard-RAG</a></h3>
-      <a href="https://github.com/saberfazliahmadi/clinguard-laya-rag"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png" width="100%" alt="ClinGuard-RAG cover" /></a>
+      <a href="https://github.com/saberfazliahmadi/clinguard-laya-rag"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/assets/linkedin/clinguard_rag_flow.gif" width="100%" alt="ClinGuard-RAG cover" /></a>
       <p><b>Calibrated safety layer for clinical RAG: catches emergencies and prompt attacks, warns when guidelines conflict, and abstains when evidence is missing. Its checks are built for small "System-1" decision models (Laya, Jev) instead of an LLM judge.</b></p>
       <ul>
         <li>On 10 held-out cases with saved probability scores: <b>10/10</b> correct decisions and <b>0/5</b> unsafe claims leaked (no-guard baseline: 4/10 and 5/5)</li>
