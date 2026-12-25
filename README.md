@@ -138,15 +138,15 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
       <b>Stack:</b> Python · Laya · pytest · mypy · Docker</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>AI Checklist Factory <sub><i>· private repo</i></sub></h3>
-      <img src="https://raw.githubusercontent.com/saberfazliahmadi/spam-detection-tfidf/main/images/Clinical_AI_Checklist_Factory.png" width="100%" alt="AI Checklist Factory: automated knowledge extraction from German medical guidelines" />
-      <p><b>M.Sc. team research prototype with a leading German university medical center: turns long German clinical guideline PDFs into evidence-linked medication checklists that doctors review.</b></p>
+      <h3><a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live">EU Tech &amp; AI Jobs: Live</a></h3>
+      <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live"><img src="https://raw.githubusercontent.com/saberfazliahmadi/eu-tech-jobs-live/main/docs/assets/linkedin-infographic.gif" width="100%" alt="EU Tech and AI Jobs Live pipeline overview" /></a>
+      <p><b>Daily-refreshed board of English-friendly tech and AI jobs in Europe, pulled from 100 company boards through 5 official ATS APIs (no scraping).</b></p>
       <ul>
-        <li>Every extracted rule links back to its source page and highlighted passage</li>
-        <li>Human-in-the-loop review (accept / refine / reject) with a full audit trail</li>
-        <li>Layout-aware PDF parsing plus a vision-language model, so rules inside tables are read too; no patient data processed</li>
+        <li>Posting X-Ray: extracts pay, visa sponsorship and hidden German-language requirements</li>
+        <li>Filters out stale and ghost jobs; CV matching runs 100% in the browser</li>
+        <li><a href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/"><b>Open the live dashboard →</b></a></li>
       </ul>
-      <sub><b>Stack:</b> Python · FastAPI · Docling · Qwen2.5-VL · PyMuPDF · SQLite</sub>
+      <sub><b>Stack:</b> Python · GitHub Actions · GitHub Pages · JavaScript</sub>
     </td>
   </tr>
 </table>
@@ -168,15 +168,15 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
       <sub><b>Stack:</b> React · TypeScript · Laravel · PHP · Python · MySQL · PostgreSQL · Redis</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live">EU Tech &amp; AI Jobs: Live</a></h3>
-      <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live"><img src="https://raw.githubusercontent.com/saberfazliahmadi/eu-tech-jobs-live/main/docs/assets/linkedin-infographic.gif" width="100%" alt="EU Tech and AI Jobs Live pipeline overview" /></a>
-      <p><b>Daily-refreshed board of English-friendly tech and AI jobs in Europe, pulled from 100 company boards through 5 official ATS APIs (no scraping).</b></p>
+      <h3>AI Checklist Factory <sub><i>· private repo</i></sub></h3>
+      <img src="https://raw.githubusercontent.com/saberfazliahmadi/spam-detection-tfidf/main/images/Clinical_AI_Checklist_Factory.png" width="100%" alt="AI Checklist Factory: automated knowledge extraction from German medical guidelines" />
+      <p><b>M.Sc. team research prototype with a leading German university medical center: turns long German clinical guideline PDFs into evidence-linked medication checklists that doctors review.</b></p>
       <ul>
-        <li>Posting X-Ray: extracts pay, visa sponsorship and hidden German-language requirements</li>
-        <li>Filters out stale and ghost jobs; CV matching runs 100% in the browser</li>
-        <li><a href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/"><b>Open the live dashboard →</b></a></li>
+        <li>Every extracted rule links back to its source page and highlighted passage</li>
+        <li>Human-in-the-loop review (accept / refine / reject) with a full audit trail</li>
+        <li>Layout-aware PDF parsing plus a vision-language model, so rules inside tables are read too; no patient data processed</li>
       </ul>
-      <sub><b>Stack:</b> Python · GitHub Actions · GitHub Pages · JavaScript</sub>
+      <sub><b>Stack:</b> Python · FastAPI · Docling · Qwen2.5-VL · PyMuPDF · SQLite</sub>
     </td>
   </tr>
 </table>
