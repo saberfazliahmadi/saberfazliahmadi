@@ -156,7 +156,7 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a https://github.com/saberfazliahmadi/clinic-management-software>MatabeOnline Clinic Management Platform</a></h3>
+      <h3><a href="https://github.com/saberfazliahmadi/clinic-management-software" >MatabeOnline Clinic Management Platform</a></h3>
       <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/images/Architecting_the_Intelligent_Clinic_Slide_1.png" width="100%" alt="MatabeOnline: architecting the intelligent clinic" /></a>
       <p><b>AI-powered clinic management SaaS that I founded and built end to end, used by real clinics.</b></p>
       <ul>
