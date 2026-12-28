@@ -156,16 +156,17 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saberfazliahmadi/clinic-management-software" >MatabeOnline Clinic Management Platform</a></h3>
-      <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/images/Architecting_the_Intelligent_Clinic_Slide_1.png" width="100%" alt="MatabeOnline: architecting the intelligent clinic" /></a>
-      <p><b>AI-powered clinic management SaaS that I founded and built end to end, used by real clinics.</b></p>
+      <h3><a href="https://github.com/saberfazliahmadi/clinic-management-software">MatabeOnline Clinic Management Platform</a> <sub><i>· v2.0.0</i></sub></h3>
+      <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/docs/images/inspector-medication.png" width="100%" alt="MatabeOnline AI Inspector: fixed clinical rules next to unguarded gemma4:e2b answers" /></a>
+      <p><b>Multi-clinic SaaS I founded and built end to end — now modernized in public with Laravel 13 and an optional, offline-first Python/FastAPI AI safety sidecar (one-command Docker Compose demo).</b></p>
       <ul>
-        <li>Full product, every layer: React + TypeScript UI, Laravel backend, Python ML services behind FastAPI</li>
-        <li>Clinical decision support aimed at reducing medication errors</li>
-        <li>Multi-tenant design · RBAC · JWT · query optimization</li>
-        <li><b>Public code:</b> <a href="https://github.com/saberfazliahmadi/clinic-management-software">the Laravel 8 core</a> (patients, appointments, billing, user roles). The React UI and AI services are not in that repo.</li>
+        <li><b>4 verifiable AI prototypes (off by default):</b> medication/allergy rules with proof steps, temporal schedule solver, bilingual DE/EN guideline RAG with 5-layer prompt-injection defense, and an OpenCV/NumPy EHR photo gate + clinic-scoped Visual RAG (CNN trained in PyTorch, run in pure NumPy with closed-form Grad-CAM)</li>
+        <li><b>AI Inspector:</b> live verified checks next to 25 recorded unguarded <code>gemma4:e2b</code> runs (0/5 on the fampridine–epilepsy case)</li>
+        <li><b>3,517 tests across 4 CI jobs</b> (1,801 PHPUnit on PHP 8.4 · 1,660 pytest · 56 live Bridge tests without <code>torch</code> · Docker Compose smoke test), 7 ADRs, and CI-checked benchmarks</li>
+        <li>Try locally with <code>docker compose up --build</code> (demo-only; original commercial React UI is kept separate)</li>
       </ul>
-      <sub><b>Stack:</b> React · TypeScript · Laravel · PHP · Python · MySQL · PostgreSQL · Redis</sub>
+      <sub>AI features are an engineering prototype (not a CE/MDR medical device); benchmarks use invented data and publish known weak spots.<br/>
+      <b>Stack:</b> Laravel 13 · PHP 8.4 · Python 3.12 · FastAPI · PyTorch / NumPy · OpenCV · MariaDB · Docker Compose</sub>
     </td>
     <td width="50%" valign="top">
       <h3>AI Checklist Factory <sub><i>· private repo</i></sub></h3>
