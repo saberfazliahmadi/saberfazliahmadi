@@ -156,8 +156,8 @@ All four are tested in CI (**400+ tests** in total) and state exactly how their 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saberfazliahmadi/clinic-management-software">MatabeOnline Clinic Management Platform</a> <sub><i>· v2.0.0</i></sub></h3>
-      <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/docs/images/inspector-medication.png" width="100%" alt="MatabeOnline AI Inspector: fixed clinical rules next to unguarded gemma4:e2b answers" /></a>
+      <h3><a href="https://github.com/saberfazliahmadi/clinic-management-software">MatabeOnline Clinic Management Platform</a> <sub><i>· v2.0.1</i></sub></h3>
+      <a href="https://github.com/saberfazliahmadi/clinic-management-software"><img src="https://raw.githubusercontent.com/saberfazliahmadi/clinic-management-software/master/docs/images/flows/matabeonline-overview-flow.gif" width="100%" alt="Animated overview of MatabeOnline: a multi-clinic Laravel 13 core and an optional, offline-first FastAPI service with medication, schedule, guideline and photo checks, connected by signed requests across a private boundary" /></a>
       <p><b>Multi-clinic SaaS I founded and built end to end — now modernized in public with Laravel 13 and an optional, offline-first Python/FastAPI AI safety sidecar (one-command Docker Compose demo).</b></p>
       <ul>
         <li><b>4 verifiable AI prototypes (off by default):</b> medication/allergy rules with proof steps, temporal schedule solver, bilingual DE/EN guideline RAG with 5-layer prompt-injection defense, and an OpenCV/NumPy EHR photo gate + clinic-scoped Visual RAG (CNN trained in PyTorch, run in pure NumPy with closed-form Grad-CAM)</li>
